@@ -1,13 +1,230 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio-v3</title>
+    <title>Riley Brickman</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+    <div class="container">
+      <!-- Header -->
+      <header>
+        <div class="header-content">
+          <div class="profile-photo"></div>
+
+          <div class="header-text">
+            <h1>riley brickman</h1>
+            <p class="tagline">front-end developer / ui enthusiast</p>
+
+            <div class="links">
+              <a href="mailto:rbrickmn@gmail.com">email</a>
+              <a
+                href="https://github.com/rbrickmn"
+                target="_blank"
+                rel="noopener noreferrer"
+                >github</a
+              >
+              <a
+                href="https://linkedin.com/in/riley-brickman-403537338"
+                target="_blank"
+                rel="noopener noreferrer"
+                >linkedin</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="intro">
+          <p>
+            i'm a front-end developer. i specialize in react but i'm constantly learning new frameworks, languages, and tools. i'm also a big advocate for ai-assisted development. i also love cats.
+          </p>
+          <p>
+            currently building projects and seeking a full-time role where i can contribute to building clean, efficient web experiences. always open to interesting collaborations. 
+          </p>
+        </div>
+      </header>
+
+      <!-- Experience -->
+      <section>
+        <h2>experience</h2>
+
+        <div class="experience-item">
+          <div class="item-header">
+            <h3>Front-End Developer</h3>
+            <span class="date">2022 - present</span>
+          </div>
+          <p class="company">Personal Projects & Open Source</p>
+          <ul>
+            <li>
+              developed and maintained personal projects using react, focusing
+              on responsive design
+            </li>
+            <li>
+              built modern web applications with emphasis on clean code and ux
+              best practices
+            </li>
+            <li>
+              actively building portfolio to transition into professional
+              development work
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section>
+        <h2>projects</h2>
+
+        <div class="project-item">
+          <div class="item-header">
+            <h3>zentab</h3>
+            <a
+              href="https://github.com/rbrickmn/zentab"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+              >github →</a
+            >
+          </div>
+          <p>
+            minimalist new tab replacement for chrome. clean interface for
+            focused browsing.
+          </p>
+          <p class="tech-stack">html, css, javascript, chrome extension</p>
+        </div>
+
+        <div class="project-item">
+          <div class="item-header">
+            <h3>syntaxsprint</h3>
+            <a
+              href="https://syntaxsprint-app.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+              >live site →</a
+            >
+          </div>
+          <p>
+            typing game designed for programmers. practice coding speed with
+            real syntax.
+          </p>
+          <p class="tech-stack">react, css, marked.js, vite</p>
+        </div>
+
+        <div class="project-item">
+          <div class="item-header">
+            <h3>regex playground</h3>
+            <a
+              href="https://regex-playground-gray.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+              >live site →</a
+            >
+          </div>
+          <p>interactive tool for testing and learning regular expressions.</p>
+          <p class="tech-stack">react, tailwind css, vite</p>
+        </div>
+
+        <div class="project-item">
+          <div class="item-header">
+            <h3>mixmaster</h3>
+            <a
+              href="https://github.com/rbrickmn/mixmaster-app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+              >github →</a
+            >
+          </div>
+          <p>
+            create spotify playlists with ease. integrates with spotify api for
+            seamless playlist management.
+          </p>
+          <p class="tech-stack">react, css, spotify api</p>
+        </div>
+
+        <div class="project-item">
+          <div class="item-header">
+            <h3>mousetrack</h3>
+            <a
+              href="https://mousetrack-app.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+              >live site →</a
+            >
+          </div>
+          <p>
+            mouse performance analyzer for tracking and improving cursor
+            accuracy.
+          </p>
+          <p class="tech-stack">html, css, javascript</p>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section>
+        <h2>education</h2>
+
+        <div class="education-item">
+          <div class="item-header">
+            <h3>tri-county technical college</h3>
+            <span class="date">2020 - 2022</span>
+          </div>
+          <p class="degree">a.a.s, computer technology</p>
+        </div>
+
+        <div class="education-item">
+          <div class="item-header">
+            <h3>codecademy</h3>
+            <span class="date">jan 2024 - nov 2024</span>
+          </div>
+          <p class="degree">career path, front-end engineer</p>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section>
+        <h2>skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>languages</h3>
+            <ul>
+              <li>javascript</li>
+              <li>html</li>
+              <li>css</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>frameworks</h3>
+            <ul>
+              <li>react</li>
+              <li>tailwind css</li>
+              <li>bootstrap</li>
+              <li>wordpress</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>tools</h3>
+            <ul>
+              <li>git / github</li>
+              <li>vite</li>
+              <li>vs code</li>
+              <li>vercel</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <p>made by riley. batteries not included</p>
+      </footer>
+    </div>
   </body>
 </html>
