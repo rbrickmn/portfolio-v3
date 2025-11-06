@@ -241,3 +241,23 @@ footer {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* Viewer Counter */
+.viewer-counter {
+  margin-left: auto;
+  font-size: 12px;
+  color: #71717a;
+  padding: 4px 12px;
+  border: 1px solid #27272a;
+  border-radius: 4px;
+  background-color: #18181b;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .viewer-counter {
+    margin-left: 0;
+    margin-top: 16px;
+    align-self: center;
+  }
+}
