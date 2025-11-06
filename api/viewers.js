@@ -1,9 +1,9 @@
-// In-memory store (for production, consider using Vercel KV or a database)
+// In-memory store
 const viewers = new Map();
 
 // Clean up viewers older than 30 seconds (consider them inactive)
-const CLEANUP_INTERVAL = 30000; // 30 seconds
-const VIEWER_TIMEOUT = 30000; // 30 seconds
+const CLEANUP_INTERVAL = 30000;
+const VIEWER_TIMEOUT = 30000;
 
 setInterval(() => {
   const now = Date.now();

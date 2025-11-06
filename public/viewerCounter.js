@@ -2,7 +2,7 @@ class ViewerCounter {
   constructor() {
     this.viewerId = this.generateViewerId();
     this.apiUrl = '/api/viewers';
-    this.pollInterval = 5000; // 5 seconds
+    this.pollInterval = 5000;
     this.pollTimer = null;
     this.unloadHandler = null;
     this.init();
@@ -53,7 +53,6 @@ class ViewerCounter {
 
   handleUnload() {
     // Note: This is best-effort. Browsers may not always send the request
-    // For production, consider using the Beacon API or just rely on timeout
     if (navigator.sendBeacon) {
       navigator.sendBeacon(
         this.apiUrl,
